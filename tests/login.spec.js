@@ -12,4 +12,5 @@ test('Verify Successful Login', async ({page}) => {
 
     // Verify that the home page is displayed after successful login
     await expect(page.locator('.title')).toHaveText('Products');
+    console.log('Login successful and home page is displayed.');
 }); 
